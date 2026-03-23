@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梦织机 Dream Weaver | 记录你的梦境，与全球意识共振</title>
+    <meta name="description" content="梦织机是一个记录梦境并生成全球梦境史诗的平台。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-orb orb-1"></div>
+    <div class="background-orb orb-2"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div class="logo">🌙 梦织机</div>
+            <h1>编织你的<br><span class="gradient-text">梦境宇宙</span></h1>
+            <p class="subtitle">记录你的梦境，与全球意识共振。每一个梦，都是宏大史诗的一行诗句。</p>
+        </header>
+
+        <section class="dream-input-section glass-card">
+            <h2>记录梦境</h2>
+            <div class="input-group">
+                <textarea id="dreamInput" placeholder="昨晚，你梦见了什么？描述那些光怪陆离的景象..." spellcheck="false"></textarea>
+                <div class="input-footer">
+                    <span class="char-count">0 字</span>
+                    <button id="submitBtn" onclick="submitDream()">
+                        <span class="btn-text">织入梦网</span>
+                        <span class="btn-icon">✨</span>
+                    </button>
+                </div>
+            </div>
+            <div id="submitStatus" class="status-message hidden"></div>
+        </section>
+
+        <section class="epic-section glass-card">
+            <div class="epic-header">
+                <h2>今日全球史诗</h2>
+                <div class="date-badge" id="currentDate">2023.11.23</div>
+            </div>
+            <div id="epicContent" class="epic-content loading">
+                <div class="loader"></div>
+                <p>正在从全球潜意识中提取史诗...</p>
+            </div>
+            <div class="epic-footer">
+                <p>📊 基于 <span id="dreamCount">--</span> 个全球梦境编织</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
